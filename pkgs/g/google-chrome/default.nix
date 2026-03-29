@@ -4,7 +4,6 @@
 , makeWrapper
 , patchelf
 
-, adobe-flash-player
 , adwaita-icon-theme
 , alsa-lib
 , at-spi2-atk
@@ -40,8 +39,6 @@
 , systemd_lib
 , util-linux_lib
 , xdg-utils
-
-, flash ? false
 
 , channel
 }:
@@ -127,8 +124,6 @@ stdenv.mkDerivation rec {
     systemd_lib
     util-linux_lib
     xdg-utils
-  ] ++ optionals flash [
-    adobe-flash-player
   ];
 
   chromeBinPath = makeSearchPath "bin" buildInputs;

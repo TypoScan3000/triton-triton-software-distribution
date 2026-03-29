@@ -546,14 +546,6 @@ acpid = callPackage ../pkgs/a/acpid { };
 
 adns = callPackage ../pkgs/a/adns { };
 
-adobe-flash-player_stable = callPackage ../pkgs/a/adobe-flash-player {
-  channel = "stable";
-};
-adobe-flash-player_beta = callPackage ../pkgs/a/adobe-flash-player {
-  channel = "beta";
-};
-adobe-flash-player = callPackageAlias "adobe-flash-player_stable" { };
-
 adwaita-icon-theme_3-30 = callPackage ../pkgs/a/adwaita-icon-theme {
   channel = "3.30";
   gdk-pixbuf = pkgs.gdk-pixbuf_2-38;
