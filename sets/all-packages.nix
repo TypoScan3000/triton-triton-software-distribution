@@ -3954,24 +3954,6 @@ qrencode = callPackage ../pkgs/q/qrencode { };
 
 qt5 = callPackage ../pkgs/q/qt { };
 
-quassel = callPackage ../pkgs/q/quassel rec {
-  monolithic = true;
-  daemon = false;
-  client = false;
-};
-quasselDaemon = pkgs.quassel.override {
-  monolithic = false;
-  daemon = true;
-  client = false;
-  tag = "-daemon";
-};
-quasselClient = hiPrio (pkgs.quassel.override {
-  monolithic = false;
-  daemon = false;
-  client = true;
-  tag = "-client";
-});
-
 quazip = callPackage ../pkgs/q/quazip { };
 
 radvd = callPackage ../pkgs/r/radvd { };
