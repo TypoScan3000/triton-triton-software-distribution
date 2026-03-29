@@ -3534,8 +3534,6 @@ nodejs = callPackageAlias "nodejs_11" { };
 
 noise = callPackage ../pkgs/n/noise { };
 
-nomad = pkgs.goPackages.nomad;
-
 notmuch = callPackage ../pkgs/n/notmuch { };
 
 npapi_sdk = callPackage ../pkgs/n/npapi-sdk { };

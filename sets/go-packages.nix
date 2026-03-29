@@ -38,8 +38,6 @@ let
 
   mc = callPackage ../pkgs/m/mc { };
 
-  nomad = callPackage ../pkgs/n/nomad { };
-
   rclone = callPackage ../pkgs/r/rclone { };
 
   syncthing = callPackage ../pkgs/s/syncthing { };
