@@ -293,15 +293,6 @@ decorator = callPackage ../pkgs/d/decorator { };
 
 defusedxml = callPackage ../pkgs/d/defusedxml { };
 
-deluge = callPackage ../pkgs/d/deluge {
-  channel = "stable";
-};
-deluge_head = callPackage ../pkgs/d/deluge {
-  channel = "head";
-};
-
-deluge-client = callPackage ../pkgs/d/deluge-client { };
-
 diffoscope = callPackage ../pkgs/d/diffoscope { };
 
 discogs-client = callPackage ../pkgs/d/discogs-client { };
