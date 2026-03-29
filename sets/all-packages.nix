@@ -1345,8 +1345,6 @@ exfat-utils = callPackage ../pkgs/e/exfat-utils { };
 
 exiv2 = callPackage ../pkgs/e/exiv2 { };
 
-exo = callPackage ../pkgs/e/exo { };
-
 expat = callPackage ../pkgs/e/expat { };
 
 expect = callPackage ../pkgs/e/expect { };
