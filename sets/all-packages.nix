@@ -2815,8 +2815,6 @@ libtirpc = callPackage ../pkgs/l/libtirpc { };
 
 libtool = callPackage ../pkgs/l/libtool { };
 
-libtorrent = callPackage ../pkgs/l/libtorrent { };
-
 libtorrent-rasterbar_1-1 = callPackage ../pkgs/l/libtorrent-rasterbar {
   channel = "1.1";
 };
@@ -4035,8 +4033,6 @@ rsync = callPackage ../pkgs/r/rsync { };
 rtkit = callPackage ../pkgs/r/rtkit { };
 
 rtmpdump = callPackage ../pkgs/r/rtmpdump { };
-
-rtorrent = callPackage ../pkgs/r/rtorrent { };
 
 rubberband = callPackage ../pkgs/r/rubberband { };
 
