@@ -609,8 +609,6 @@ argyllcms = callPackage ../pkgs/a/argyllcms { };
 aria2 = callPackage ../pkgs/a/aria2 { };
 aria = callPackageAlias "aria2" { };
 
-arkive = callPackage ../pkgs/a/arkive { };
-
 asciidoctor_1 = callPackage ../pkgs/a/asciidoctor {
   channel = "1";
 };
