@@ -3233,8 +3233,6 @@ mft = callPackage ../pkgs/m/mft {
 
 mfx-dispatcher = callPackage ../pkgs/m/mfx-dispatcher { };
 
-mg = callPackage ../pkgs/m/mg { };
-
 mime-types = callPackage ../pkgs/m/mime-types { };
 
 minicom = callPackage ../pkgs/m/minicom { };
