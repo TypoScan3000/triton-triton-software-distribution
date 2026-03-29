@@ -2397,8 +2397,6 @@ leveldb = callPackage ../pkgs/l/leveldb { };
 
 lftp = callPackage ../pkgs/l/lftp { };
 
-lib-bash = callPackage ../pkgs/l/lib-bash { };
-
 libaacs = callPackage ../pkgs/l/libaacs { };
 
 libaccounts-glib = callPackage ../pkgs/l/libaccounts-glib { };
