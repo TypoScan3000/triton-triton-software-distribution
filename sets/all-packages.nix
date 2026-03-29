@@ -2351,8 +2351,6 @@ keyutils = callPackage ../pkgs/k/keyutils { };
 
 kid3 = callPackage ../pkgs/k/kid3 { };
 
-kitty = callPackage ../pkgs/k/kitty { };
-
 kmod = callPackage ../pkgs/k/kmod { };
 
 kmscon = callPackage ../pkgs/k/kmscon { };
