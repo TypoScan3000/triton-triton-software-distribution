@@ -4526,10 +4526,6 @@ xfsprogs = callPackage ../pkgs/x/xfsprogs { };
 
 xfsprogs_lib = pkgs.xfsprogs.lib;
 
-xine-lib = callPackage ../pkgs/x/xine-lib { };
-
-xine-ui = callPackage ../pkgs/x/xine-ui { };
-
 xkbcomp = callPackage ../pkgs/x/xkbcomp { };
 
 xkeyboard-config = callPackage ../pkgs/x/xkeyboard-config { };
