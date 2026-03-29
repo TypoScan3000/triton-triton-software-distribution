@@ -1058,10 +1058,6 @@ compiler-rt = callPackageAlias "compiler-rt_9" { };
 
 conntrack-tools = callPackage ../pkgs/c/conntrack-tools { };
 
-consul = pkgs.goPackages.consul;
-
-consul-template = pkgs.goPackages.consul-template;
-
 coreutils = callPackage ../pkgs/c/coreutils { };
 
 coreutils_small = callPackage ../pkgs/c/coreutils {
