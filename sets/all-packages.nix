@@ -1292,8 +1292,6 @@ ell = callPackage ../pkgs/e/ell { };
 
 elvish = pkgs.goPackages.elvish;
 
-emacs = callPackage ../pkgs/e/emacs { };
-
 enchant = callPackage ../pkgs/e/enchant { };
 
 eog_3-26 = callPackage ../pkgs/e/eog {

@@ -39,7 +39,6 @@ with import ./release-lib.nix { inherit supportedSystems; };
   dhcp = linux;
   diffutils = all;
   e2fsprogs = linux;
-  emacs24 = all;
   enscript = all;
   file = all;
   findutils = all;
