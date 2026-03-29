@@ -127,17 +127,6 @@ let
   #
   # }) // {inherit ;};
 
-  # evieext = (mkDerivation "evieext" {
-  #   name = "evieext-1.1.1";
-  #   src = fetchurl {
-  #     url = mirror://xorg/individual/proto/evieext-1.1.1.tar.bz2;
-  #     sha256 = "1zik4xcvm6hppd13irn9520ip8rblcw682x9fxjzb6bd8ca43xqw";
-  #   };
-  #   nativeBuildInputs = [ utilmacros ];
-  #   buildInputs = [ ];
-  #
-  # }) // {inherit ;};
-
   fontadobe100dpi = (mkDerivation "fontadobe100dpi" {
     name = "font-adobe-100dpi-1.0.3";
     src = fetchurl {

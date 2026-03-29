@@ -1317,8 +1317,6 @@ etcd = pkgs.goPackages.etcd;
 
 ethtool = callPackage ../pkgs/e/ethtool { };
 
-evieext = callPackage ../pkgs/e/evieext { };
-
 evince_3-32 = callPackage ../pkgs/e/evince {
   channel = "3.32";
   adwaita-icon-theme = pkgs.adwaita-icon-theme_3-30;
