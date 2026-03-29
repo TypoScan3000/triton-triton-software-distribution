@@ -1558,8 +1558,6 @@ makeFontsCache =
 
 fontforge = callPackage ../pkgs/f/fontforge { };
 
-fox = callPackage ../pkgs/f/fox { };
-
 freefont_ttf = callPackage ../pkgs/f/freefont-ttf { };
 
 freeglut = callPackage ../pkgs/f/freeglut { };
