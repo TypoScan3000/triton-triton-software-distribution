@@ -2998,12 +2998,6 @@ libxmlxx = callPackage ../pkgs/l/libxmlxx { };
 libzen = callPackage ../pkgs/l/libzen { };
 ################################################################################
 
-lightdm = callPackage ../pkgs/l/lightdm { };
-
-lightdm-gtk-greeter = callPackage ../pkgs/l/lightdm-gtk-greeter { };
-
-light-locker = callPackage ../pkgs/l/light-locker { };
-
 lilv = callPackage ../pkgs/l/lilv { };
 
 linenoise = callPackage ../pkgs/l/linenoise { };
