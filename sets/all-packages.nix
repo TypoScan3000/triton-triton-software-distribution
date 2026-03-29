@@ -4441,8 +4441,6 @@ valgrind = callPackage ../pkgs/v/valgrind { };
 
 vamp-plugin-sdk = callPackage ../pkgs/v/vamp-plugin-sdk { };
 
-vault = pkgs.goPackages.vault;
-
 vcdimager = callPackage ../pkgs/v/vcdimager { };
 
 vde2 = callPackage ../pkgs/v/vde2 { };

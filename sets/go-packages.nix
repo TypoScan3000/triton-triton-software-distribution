@@ -46,6 +46,4 @@ let
 
   teleport = callPackage ../pkgs/t/teleport { };
 
-  vault = callPackage ../pkgs/v/vault { };
-
   }; in self
