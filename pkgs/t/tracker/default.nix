@@ -104,7 +104,6 @@ stdenv.mkDerivation rec {
     c-ares
     #cairo
     dconf
-    #enca
     #evolution
     evolution-data-server
     exempi
