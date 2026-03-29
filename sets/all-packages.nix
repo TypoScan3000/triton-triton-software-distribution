@@ -4518,8 +4518,6 @@ xfconf_4-12 = callPackage ../pkgs/x/xfconf {
 };
 xfconf = callPackageAlias "xfconf_4-12" { };
 
-xfe = callPackage ../pkgs/x/xfe { };
-
 xfs = callPackage ../pkgs/x/xfs { };
 
 xfsprogs = callPackage ../pkgs/x/xfsprogs { };
