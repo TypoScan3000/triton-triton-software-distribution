@@ -4089,8 +4089,6 @@ slang = callPackage ../pkgs/s/slang { };
 
 sleuthkit = callPackage ../pkgs/s/sleuthkit { };
 
-slock = callPackage ../pkgs/s/slock { };
-
 smartmontools = callPackage ../pkgs/s/smartmontools { };
 
 snappy = callPackage ../pkgs/s/snappy { };
