@@ -4121,8 +4121,6 @@ spidermonkey_52 = callPackage ../pkgs/s/spidermonkey {
 };
 spidermonkey = callPackageAlias "spidermonkey_52" { };
 
-split2flac = callPackage ../pkgs/s/split2flac { };
-
 sqlite = callPackage ../pkgs/s/sqlite { };
 
 squashfs-tools = callPackage ../pkgs/s/squashfs-tools { };
