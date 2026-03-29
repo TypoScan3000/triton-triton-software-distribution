@@ -4028,8 +4028,6 @@ rustPackages_nightly = callPackageAlias "rustPackages" {
   channel = "nightly";
 };
 
-sakura = callPackage ../pkgs/s/sakura { };
-
 samba_full = callPackage ../pkgs/s/samba { };
 samba_client = callPackageAlias "samba_full" {
   type = "client";
