@@ -3257,8 +3257,6 @@ minicom = callPackage ../pkgs/m/minicom { };
 
 minidlna = callPackage ../pkgs/m/minidlna { };
 
-minio = pkgs.goPackages.minio;
-
 minipro = callPackage ../pkgs/m/minipro { };
 
 minisign = callPackage ../pkgs/m/minisign { };

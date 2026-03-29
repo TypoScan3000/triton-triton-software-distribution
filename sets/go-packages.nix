@@ -20,10 +20,6 @@ let
   fetchGo = callPackage ../pkgs/g/go/fetch.nix { };
 
   # Packages
-  consul = callPackage ../pkgs/c/consul { };
-
-  consul-template = callPackage ../pkgs/c/consul-template { };
-
   dnscrypt-proxy = callPackage ../pkgs/d/dnscrypt-proxy { };
 
   elvish = callPackage ../pkgs/e/elvish { };
@@ -41,8 +37,6 @@ let
   lego = callPackage ../pkgs/l/lego { };
 
   mc = callPackage ../pkgs/m/mc { };
-
-  minio = callPackage ../pkgs/m/minio { };
 
   nomad = callPackage ../pkgs/n/nomad { };
 
