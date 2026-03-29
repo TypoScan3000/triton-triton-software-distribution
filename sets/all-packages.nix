@@ -648,14 +648,6 @@ atkmm_2-24 = callPackage ../pkgs/a/atkmm {
 };
 atkmm = callPackageAlias "atkmm_2-24" { };
 
-atom_stable = callPackage ../pkgs/a/atom {
-  channel = "stable";
-};
-atom_beta = callPackage ../pkgs/a/atom {
-  channel = "beta";
-};
-atom = callPackageAlias "atom_stable" { };
-
 atop = callPackage ../pkgs/a/atop { };
 
 attr = callPackage ../pkgs/a/attr { };
