@@ -552,8 +552,6 @@ adwaita-icon-theme_3-30 = callPackage ../pkgs/a/adwaita-icon-theme {
 };
 adwaita-icon-theme = callPackageAlias "adwaita-icon-theme_3-30" { };
 
-adwaita-qt = callPackage ../pkgs/a/adwaita-qt { };
-
 afflib = callPackage ../pkgs/a/afflib { };
 
 alacritty = pkgs.rustPackages.alacritty;
