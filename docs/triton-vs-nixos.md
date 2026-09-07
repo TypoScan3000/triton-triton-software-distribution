@@ -12,9 +12,9 @@ Changes incorporated in Triton
 * absolute-pkgconfig hook
 
   + pkg-conf is now part of stdenv
-  + patches pkgs-config files to use explicit paths file/lib references,
-    which elimates the needs for propagating pkg-config dependencies.
-    (propagatation very bad and impure)
+  + patches pkg-config files to use explicit paths file/lib references,
+    which eliminates the need for propagating pkg-config dependencies.
+    (propagation very bad and impure)
 
 * absolute-libtool hook
 
@@ -29,7 +29,7 @@ Changes incorporated in Triton
 
 * Remove stdenv.system and other broken platform specific functions.  These
   functions only respected the host system, and were not cross compilation
-  aware.  stdenv.system is now stdenv.hostSystem & stdenv,targetSystem.
+  aware.  stdenv.system is now stdenv.hostSystem & stdenv.targetSystem.
 
   + Usage
 
@@ -44,9 +44,9 @@ Changes incorporated in Triton
     - etc...
 
 * Refactored lib.platforms to be more robust and feature complete.
-* Specific platfrom tuples are now used in meta.platforms for most packages
-  and they are no referenced by attr instead of strings (for tuples).
-* Removed insecure webkit/blink version (webkitgtk-2.4, qt4, qt5(disabled by
+* Specific platform tuples are now used in meta.platforms for most packages
+  and they are now referenced by attr instead of strings (for tuples).
+* Removed insecure webkit/blink versions (webkitgtk-2.4, qt4, qt5(disabled by
   default))
 * Added cmake's ninja generator support in cmake hooks
 
@@ -75,8 +75,8 @@ Changes incorporated in Triton
   + fix pythonPackage's callPackage scope
 
 * Move vendored patches in the triton repo to triton-patches
-* Migrate packages away from a category based heirarchy to subdividing
-  based of the first few characters.
+* Migrate packages away from a category based hierarchy to subdividing
+  based on the first few characters.
 * gtk3 and qt5 are now the default where supported.
 * gtk2 & qt4 are deprecated
 
@@ -92,11 +92,11 @@ Changes incorporated in Triton
 * Remove Xorg aliases, xorg packages are accessible via xorg.<pkg>
 * Fetchurl (and company)
 
-  + added support for ipfs multihashs
+  + added support for ipfs multihashes
   + added support for sha512
   + removed support for md5 & sha1
-  + add support for hashs & hash files provided by upstream sources, used
-    for verifing hashes.
+  + add support for hashes & hash files provided by upstream sources, used
+    for verifying hashes.
 
     - md5Confirm/md5Url (only for verification)
     - sha1Confirm/sha1Url (only for verification)
@@ -135,8 +135,8 @@ Changes incorporated in Triton
 
 * Disable recursion in all-packages.nix
 
-  + This means you can't use `gtk = gtk_3`, these types of alliases do NOT
-    pass overrides through aliases causing adverse affects.
+  + This means you can't use `gtk = gtk_3`, these types of aliases do NOT
+    pass overrides through aliases causing adverse effects.
 
 * Go Lang
 
